@@ -27,4 +27,4 @@ These are personal projects, built solo with AI-assisted development. Each READM
 
 ## Contact
 
-[Portfolio](https://porfolio-renatolagos-projects.vercel.app) · [LinkedIn](https://www.linkedin.com/in/renato-lagos/)
+[Portfolio](https://renatolagos.vercel.app) · [LinkedIn](https://www.linkedin.com/in/renato-lagos/)
